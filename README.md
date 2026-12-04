@@ -20,7 +20,9 @@ The project demonstrates how an integrated ERP system connects business operatio
 - Point of Sale (POS)
 - Accounting
 - Employees
-- Project
+- Manufactring
+- HR
+- CRM
 
 ## Project Objective
 To demonstrate the practical implementation of an integrated ERP system and the connection between different business departments.
